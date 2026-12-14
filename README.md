@@ -9,7 +9,7 @@ Supervised by Prof. Fabrizio Silvestri and Prof. Franco Maria Nardini. Manuscrip
 - [sparseup-concept-model](https://github.com/LeonardoSantoro33/sparseup-concept-model): the same concept model ported to SparseUp, a ModernBERT-based sparse retriever, with the same three variants, evaluated on MS MARCO and BEIR (NFCorpus, SciFact and FiQA).
 - [splare-lce](https://github.com/LeonardoSantoro33/splare-lce): training-free query expansion in the latent space of SPLARE, using a co-occurrence matrix of latents, evaluated on MS MARCO.
 
+> **Status (December 2026):** work on the interpretability analysis (concept naming and reweighting) is temporarily paused because the compute cluster is currently unavailable. It will resume as soon as access is restored.
+
 ## Projects
 - [splade-lens](https://github.com/LeonardoSantoro33/splade-lens): see which terms SPLADE adds to a query and a document, where each comes from, and what the score is made of. [Live demo](https://leonardosantoro33.github.io/splade-lens/)
-
-> **Status (December 2026):** work on the interpretability analysis (concept naming and reweighting) is temporarily paused because the compute cluster is currently unavailable. It will resume as soon as access is restored.
