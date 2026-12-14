@@ -11,3 +11,5 @@ Supervised by Prof. Fabrizio Silvestri and Prof. Franco Maria Nardini. Manuscrip
 
 ## Projects
 - [splade-lens](https://github.com/LeonardoSantoro33/splade-lens): see which terms SPLADE adds to a query and a document, where each comes from, and what the score is made of. [Live demo](https://leonardosantoro33.github.io/splade-lens/)
+
+> **Status (December 2026):** work on the interpretability analysis (concept naming and reweighting) is temporarily paused because the compute cluster is currently unavailable. It will resume as soon as access is restored.
