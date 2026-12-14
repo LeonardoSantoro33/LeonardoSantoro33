@@ -1,6 +1,6 @@
 # Leonardo Santoro
 
-BSc student in Computer and Automation Engineering at Sapienza University of Rome, working on interpretable learned sparse retrieval.
+BSc student in Computer and Control Engineering at Sapienza University of Rome, working on interpretable learned sparse retrieval.
 
 ## Research
 Supervised by Prof. Fabrizio Silvestri and Prof. Franco Maria Nardini. Manuscript in preparation.
